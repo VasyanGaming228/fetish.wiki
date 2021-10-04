@@ -1,1 +1,1 @@
-#Welcome to the fetish wiki!#
+# Welcome to the fetish wiki
