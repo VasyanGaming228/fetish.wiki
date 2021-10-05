@@ -1,6 +1,6 @@
 # Welcome to the fetish wiki
 
 Canela Skin - Make Me Scream Like Her
-| LEFT |
+|ТЭГИ|
 |----------------|
-| текст |
+| Pervmom.com |
