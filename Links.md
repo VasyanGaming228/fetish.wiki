@@ -27,3 +27,4 @@
 * [ХОЛИ МАКЕЛС](https://rt.pornhub.com/pornstar/holly-michaels)
 * [КЕЙША](https://rt.pornhub.com/pornstar/keisha-grey)
 * [КЕНДАЛ](https://rt.pornhub.com/pornstar/kendall-kayden)
+* [SAMANTA](https://rt.pornhub.com/model/samantha-flair-official)
