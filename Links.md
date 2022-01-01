@@ -22,6 +22,8 @@
 * [Stacy Cruz](https://rt.pornhub.com/video/search?search=stacy+cruz)
 * [Sy1bil Kailena](https://rt.pornhub.com/video/search?search=sybil+kailena)
 * [ДИАНА ГРЕЙС ( СИСЬКИ + ЖОПА)](https://rt.pornhub.com/video/search?search=diana+grace)
+* [solazola](https://rt.pornhub.com/model/solazola)
+* [luxurygirl](https://rt.pornhub.com/model/luxurygirl)
 
 
 ## АКТРИСЫ С СИСЬКАМИ
@@ -35,7 +37,7 @@
 * [themigurtt](https://rt.pornhub.com/model/themigurtt)
 * [mollyredwolf + COSPLAY](https://rt.pornhub.com/model/mollyredwolf)
 * [milana-milka](https://rt.pornhub.com/model/milana-milka)
-* [solazola](https://rt.pornhub.com/model/solazola)
+
 * 
 * 
 ## ПИСЧЕЧКА СОЧНАЯ
