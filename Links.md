@@ -31,6 +31,7 @@
 * [КЕНДАЛ](https://rt.pornhub.com/pornstar/kendall-kayden)
 * [SAMANTA](https://rt.pornhub.com/model/samantha-flair-official)
 * [КРАСИВЫЕ СИСИ (БИГ)](https://rt.pornhub.com/model/lucas-and-daisy)
+* [themigurtt](https://rt.pornhub.com/model/themigurtt)
 
 ## ПИСЧЕЧКА СОЧНАЯ
 * [БЭД СОФИА](https://rt.pornhub.com/model/bad_sofia)
